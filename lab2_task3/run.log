@@ -1,0 +1,9 @@
+N=64 p=1 iterations=4634 seq=0.0589571 s parallel=0.0475207 s difference=0
+N=64 p=2 iterations=4634 seq=0.0589571 s parallel=0.0443333 s difference=0
+N=64 p=4 iterations=4634 seq=0.0589571 s parallel=0.0574251 s difference=0
+N=128 p=1 iterations=16540 seq=0.99935 s parallel=0.669923 s difference=0
+N=128 p=2 iterations=16540 seq=0.99935 s parallel=0.570419 s difference=0
+N=128 p=4 iterations=16540 seq=0.99935 s parallel=2.25898 s difference=0
+N=192 p=1 iterations=34395 seq=4.86815 s parallel=3.02976 s difference=0
+N=192 p=2 iterations=34395 seq=4.86815 s parallel=2.5034 s difference=0
+N=192 p=4 iterations=34395 seq=4.86815 s parallel=2.46181 s difference=0
